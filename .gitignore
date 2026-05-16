@@ -1,0 +1,13 @@
+bin/
+obj/
+*.exe
+*.dll
+*.o
+*.depend
+*.layout
+highscores.txt
+savegame.txt
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
